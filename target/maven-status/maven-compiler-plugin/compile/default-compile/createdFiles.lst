@@ -1,0 +1,5 @@
+com\mhuyy\ex12_1\resources\JakartaEE10Resource.class
+murach\sql\SqlGatewayServlet.class
+murach\sql\SQLUtil.class
+com\mhuyy\ex12_1\JakartaRestConfiguration.class
+murach\sql\ConnectionPool.class
